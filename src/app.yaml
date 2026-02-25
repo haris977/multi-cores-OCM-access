@@ -1,0 +1,4 @@
+domain_path: C:\Haris\with_two_cores\with_my_new_knowledge\bootin_sequence\export\bootin_sequence\sw\Standalone_psu_cortexa53_1
+app_src_dir: C:\AMDDesignTools\2025.2\Vitis\data\embeddedsw\lib\sw_apps\hello_world
+template: hello_world
+lang: c

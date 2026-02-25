@@ -1,0 +1,12 @@
+#ifndef VARIABLEDEFINE_H
+#define VARIABLEDEFINE_H
+#include <stdint.h>
+
+#define OCM_DATA_ADDR 0xFFFC8000UL
+#define OCM_FLAG_ADDR 0xFFFCF000UL
+#define OCM_DEPTH 2000U
+#define STATE_IDLE 0x0U
+#define STATE_WRITE_DONE 0x1U
+#define STATE_READ_DONE 0x2U
+
+#endif
